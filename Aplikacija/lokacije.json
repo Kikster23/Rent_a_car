@@ -1,0 +1,16 @@
+{
+  "lokacije": [
+    {
+      "grad": "Zagreb",
+      "adresa": "Grizanska 13",
+      "broj_telefona": "0923543322",
+      "radno_vrijeme": "6 do 14"
+    },
+    {
+      "grad": "Rijeka",
+      "adresa": "Zagrebacka 12",
+      "broj_telefona": "095 3231 4432",
+      "radno_vrijeme": "6 do 16"
+    }
+  ]
+}
